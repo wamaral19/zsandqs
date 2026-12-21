@@ -11,6 +11,6 @@
   "d1_databases": [{
     "binding": "DB",
     "database_name": "zs-and-qs",
-    "database_id": "REPLACE_WITH_D1_DATABASE_ID"
+    "database_id": "f962f6f5-b1d1-4fec-b175-86c4bbb91e73"
   }]
 }
