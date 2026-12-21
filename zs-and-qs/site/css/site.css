@@ -1,0 +1,47 @@
+/* Home page layout. Colors, fonts and components come from brand.css. */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--espresso);font:400 18px/1.55 var(--font-body)}
+img{max-width:100%;height:auto;display:block}
+h1,h2{margin:0;font-family:var(--font-display);font-weight:700;text-wrap:balance}
+h1{font-size:clamp(44px,5.6vw,72px);line-height:1.08;letter-spacing:-.025em}
+h2{font-size:clamp(36px,4.4vw,56px);line-height:1.15;letter-spacing:-.02em}
+p{margin:0;text-wrap:pretty}
+a:focus-visible{outline:3px solid var(--espresso);outline-offset:3px}
+.wrap{max-width:1264px;margin:0 auto;padding-inline:32px}
+.section{padding-block:96px}
+.skip{position:absolute;left:-999px;top:8px;padding:12px 20px;background:var(--milk);color:var(--espresso);z-index:2}
+.skip:focus{left:8px}
+
+.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 32px;padding-block:20px}
+.bar nav{display:flex;flex-wrap:wrap;gap:0 28px}
+.bar nav a{color:var(--espresso);font-size:18px;font-weight:600;line-height:44px;text-decoration:none}
+.bar nav a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+
+.hero{background:var(--twilight);color:var(--ivory)}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:flex-end;gap:40px 56px;padding-top:56px}
+.hero-text{flex:1 1 440px;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:28px;padding-bottom:88px}
+.hero-text p{max-width:500px;font-size:24px;line-height:1.45}
+.hero-art{flex:1 1 420px;min-width:0;position:relative;aspect-ratio:540/420;overflow:hidden}
+.hero-art .zq-sun{position:absolute;left:6%;top:8%;width:88%}
+.hero-art img{position:absolute;left:11%;bottom:0;width:78%}
+
+#cue{display:flex;flex-direction:column;gap:48px}
+#cue h2{max-width:760px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:24px}
+
+.inside{background:var(--oat)}
+.inside .wrap{display:flex;flex-wrap:wrap;gap:48px 80px}
+.inside .wrap>div{flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:20px}
+.inside ul{flex:1 1 440px;min-width:0;margin:0;padding:0;list-style:none;border-bottom:2px solid var(--espresso);font:400 30px/1.3 var(--font-display)}
+.inside li{padding:16px 0;border-top:2px solid var(--espresso)}
+
+.shop{padding:96px 32px;background:var(--midnight) url(../images/pattern-dusk.svg) center bottom/max(1440px,100%) auto}
+.shop .zq-card{max-width:640px;margin:0 auto;padding:48px 32px;align-items:center;text-align:center;gap:20px}
+.shop h2{font-size:44px}
+
+.foot{background:var(--espresso);color:var(--sand);font-size:15px}
+.foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 48px;padding-block:40px}
+.foot .tagline{color:var(--ivory);font:400 22px/1.4 var(--font-display)}
+.foot p:last-child{flex:0 1 560px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

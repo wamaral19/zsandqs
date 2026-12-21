@@ -1,0 +1,66 @@
+/* Zs and Qs brand: fonts, colors, spacing, components.
+   Link this first on every page. */
+
+@font-face{font-family:Corben;src:url(../fonts/corben-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Corben;src:url(../fonts/corben-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Figtree;src:url(../fonts/figtree-variable.woff2) format("woff2");font-weight:300 900;font-display:swap}
+
+:root{
+  --ivory:#f7eedc; /* Page background */
+  --espresso:#2c201e; /* Main text, footers, secondary buttons */
+  --terracotta:#d76b4b; /* The main action on light backgrounds, once per view */
+  --apricot:#f3b17b; /* The main action on twilight or midnight */
+  --golden-hour:#e5be65; /* Small accents and tags */
+  --twilight:#81708d; /* Night sky: heroes and large panels */
+  --midnight:#352b40; /* Night panels that hold small text */
+  --haze:#d8cce0; /* Quiet text on midnight */
+  --mocha:#6e5850; /* Quiet text and field borders on ivory, oat or milk */
+  --sand:#dcc8a8; /* Stronger panels and hairline borders */
+  --oat:#ebddc3; /* Soft panels and plain tags */
+  --milk:#fffaf0; /* Cards on ivory or over the pattern */
+
+  --space-8:8px;
+  --space-16:16px;
+  --space-24:24px;
+  --space-40:40px;
+  --space-56:56px;
+  --space-80:80px;
+
+  --radius-field:16px;
+  --radius-card:28px;
+  --radius-full:999px;
+
+  --font-display:Corben, Georgia, serif;
+  --font-body:Figtree, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Zs and Qs components. Plain CSS classes; needs the brand tokens loaded first. */
+.zq-button{display:inline-flex;align-items:center;justify-content:center;min-height:56px;box-sizing:border-box;padding:0 28px;border:2px solid transparent;border-radius:var(--radius-full);background:var(--terracotta);color:var(--espresso);font:600 18px/1.2 var(--font-body);text-decoration:none;cursor:pointer}
+.zq-button:hover{background:var(--apricot);color:var(--espresso)}
+.zq-button:focus-visible{outline:3px solid var(--espresso);outline-offset:3px}
+.zq-button--night{background:var(--apricot)}
+.zq-button--night:hover{background:var(--golden-hour)}
+.zq-button--night:focus-visible{outline-color:var(--ivory)}
+.zq-button--dark{background:var(--espresso);color:var(--ivory)}
+.zq-button--dark:hover{background:var(--midnight);color:var(--ivory)}
+.zq-button--outline{background:transparent;border-color:var(--espresso)}
+.zq-button--outline:hover{background:var(--espresso);color:var(--ivory)}
+
+.zq-tag{display:inline-flex;align-items:center;padding:6px 14px;border-radius:var(--radius-full);background:var(--oat);color:var(--espresso);font:600 15px/1.4 var(--font-body)}
+.zq-tag--night{background:var(--midnight);color:var(--ivory)}
+.zq-tag--new{background:var(--golden-hour)}
+
+.zq-field{display:flex;flex-direction:column;gap:var(--space-8);color:var(--espresso);font:600 16px/1.5 var(--font-body)}
+.zq-field input{min-height:56px;box-sizing:border-box;width:100%;padding:0 18px;border:2px solid var(--mocha);border-radius:var(--radius-field);background:var(--milk);color:var(--espresso);font:400 18px/1.4 var(--font-body)}
+.zq-field input::placeholder{color:var(--mocha);opacity:1}
+.zq-field input:focus{outline:none;border-color:var(--twilight);box-shadow:0 0 0 4px var(--haze)}
+
+.zq-card{display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-16);padding:32px;border-radius:var(--radius-card);background:var(--milk);color:var(--espresso);font:400 18px/1.55 var(--font-body)}
+.zq-card h3{margin:0;font:700 32px/1.25 var(--font-display);letter-spacing:-.01em}
+.zq-card p{margin:0}
+.zq-card--oat{background:var(--oat)}
+.zq-card--sand{background:var(--sand)}
+.zq-card--espresso{background:var(--espresso);color:var(--ivory)}
+.zq-card--night{background:var(--midnight);color:var(--ivory)}
+
+.zq-sun{border-radius:50%;aspect-ratio:1;background:radial-gradient(closest-side,var(--terracotta) 0 64%,var(--apricot) 64.3% 82%,var(--golden-hour) 82.3% 99.7%,rgba(229,190,101,0) 100%)}
