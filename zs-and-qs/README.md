@@ -1,5 +1,14 @@
 # Zs and Qs brand kit
 
+## Brand positioning and copy
+
+Zs and Qs is a sleep-support drink mix designed to cue the body to wind down before sleep, whenever that happens. Our initial audience is night-shift nurses, who may be preparing for sleep in the morning or during the day.
+
+- Use "sleep ritual", "wind-down routine", "before sleep" and "whenever your shift ends".
+- Avoid time-of-day assumptions in customer-facing copy, such as "nightly ritual", "every night", or "before bed tonight".
+- Prelaunch line: "A new sleep ritual is coming soon."
+- Core message: "Give your body a cue that it’s time to wind down, whenever your day ends."
+
 ## What's here
 
 - `site/` is a working home page in plain HTML and CSS. Nothing to install or build.
