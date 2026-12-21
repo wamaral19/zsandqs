@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meet Zs and Qs, a new nightly ritual. Join the list for launch updates.">
+  <link rel="canonical" href="https://zsandqs.com/">
+  <meta name="theme-color" content="#171e45">
+  <title>Zs and Qs — Coming soon</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/signup.js" defer></script>
+</head>
+<body>
+  <main class="holding">
+    <section class="launch" aria-labelledby="headline">
+      <a class="wordmark" href="/" aria-label="Zs and Qs home">z’s <span>+</span> q’s</a>
+      <h1 id="headline">A little more rest.</h1>
+      <p class="intro">A new nightly ritual is coming soon.</p>
+      <form id="signup" action="/api/subscribe" method="post">
+        <label class="sr-only" for="email">Email address</label>
+        <div class="form-row">
+          <input type="email" id="email" name="email" placeholder="Your email address" autocomplete="email" required maxlength="254">
+          <button type="submit">Get early access <span aria-hidden="true">↗</span></button>
+        </div>
+        <div class="trap" aria-hidden="true"><label for="website">Website</label><input name="website" id="website" tabindex="-1" autocomplete="off"></div>
+        <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <a href="/blog/">Journal</a>
+    <div class="footer-bottom"><small>© 2026 Zs and Qs</small><a href="/privacy/">Privacy</a></div>
+  </footer>
+</body>
+</html>
